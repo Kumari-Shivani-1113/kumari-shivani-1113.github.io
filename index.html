@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kumari Shivani | Business Data Analyst</title>
+  <meta name="description" content="Business Data Analyst with 5 years of experience in Healthcare and Financial Services." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav id="navbar">
+    <span class="logo">KS</span>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <button class="hamburger" id="hamburger" aria-label="Menu">&#9776;</button>
+  </nav>
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#about" onclick="closeMobile()">About</a>
+    <a href="#skills" onclick="closeMobile()">Skills</a>
+    <a href="#experience" onclick="closeMobile()">Experience</a>
+    <a href="#projects" onclick="closeMobile()">Projects</a>
+    <a href="#education" onclick="closeMobile()">Education</a>
+    <a href="#contact" onclick="closeMobile()">Contact</a>
+  </div>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero-bg"></div>
+    <div class="grid-overlay"></div>
+    <div class="hero-content">
+      <p class="hero-eyebrow">Hello, I'm</p>
+      <h1>Kumari <span class="gradient-text">Shivani</span></h1>
+      <h2 class="hero-subtitle">Business Data Analyst</h2>
+      <p class="hero-desc">
+        5 years of experience delivering data-driven insights across Healthcare &amp; Financial Services.
+        Turning complex datasets into actionable business recommendations.
+      </p>
+      <div class="hero-btns">
+        <a href="#experience" class="btn-primary">View My Work</a>
+        <a href="#contact" class="btn-outline">Get In Touch</a>
+      </div>
+      <div class="hero-badges">
+        <span class="badge">📍 Jersey City, NJ</span>
+        <a href="https://www.linkedin.com/in/kumari--shivani/" target="_blank" class="badge badge-link">
+          <svg width="14" height="14" fill="currentColor" viewBox="0 0 24 24"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+          LinkedIn
+        </a>
+        <a href="https://github.com/Kumari-Shivani-1113" target="_blank" class="badge badge-link">
+          <svg width="14" height="14" fill="currentColor" viewBox="0 0 24 24"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
+          GitHub
+        </a>
+        <span class="badge">💼 CVS Health</span>
+      </div>
+    </div>
+    <div class="scroll-hint">
+      <span>Scroll</span>
+      <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="section section-alt">
+    <div class="container about-grid">
+      <div class="about-left">
+        <div class="avatar-wrap">
+          <div class="avatar">KS</div>
+          <div class="avatar-check">✓</div>
+        </div>
+        <div class="stats-grid">
+          <div class="stat-card"><div class="stat-val">5+</div><div class="stat-lbl">Years Experience</div></div>
+          <div class="stat-card"><div class="stat-val">12M+</div><div class="stat-lbl">Records Analyzed</div></div>
+          <div class="stat-card"><div class="stat-val">2</div><div class="stat-lbl">Industry Domains</div></div>
+          <div class="stat-card"><div class="stat-val">150+</div><div class="stat-lbl">Issues Resolved</div></div>
+        </div>
+      </div>
+      <div class="about-right">
+        <p class="eyebrow">About Me</p>
+        <h2>Turning Data Into <span class="gradient-text">Business Impact</span></h2>
+        <p>I'm a Business Data Analyst with 5 years of experience delivering data-driven insights across Healthcare and Financial Services. Currently at CVS Health, I analyze millions of clinical and claims records to surface population health trends, close care gaps, and enable leadership to make strategic decisions backed by data.</p>
+        <p>My toolkit spans SQL, Python, Power BI, Snowflake, and AWS — from writing complex queries and building automated ETL pipelines, to designing executive dashboards that track 25+ KPIs. I hold an MS in Information Systems from Pace University, New York.</p>
+        <p>I thrive at the intersection of business requirements and technical execution: translating stakeholder needs into BRDs and user stories, owning UAT, and communicating findings that move the needle on quality, efficiency, and outcomes.</p>
+        <div class="tag-row">
+          <span class="tag">SQL</span><span class="tag">Python</span><span class="tag">Power BI</span>
+          <span class="tag">Snowflake</span><span class="tag">AWS</span><span class="tag">Healthcare Analytics</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills" class="section">
+    <div class="container">
+      <p class="eyebrow center">Technical Expertise</p>
+      <h2 class="center">Skills &amp; Technologies</h2>
+      <div class="skills-grid">
+        <div class="skill-card">
+          <div class="skill-header"><span class="skill-icon">💻</span><span>Programming &amp; Analysis</span></div>
+          <div class="skill-tags"><span>SQL</span><span>Python</span><span>Pandas</span><span>NumPy</span><span>Matplotlib</span><span>Seaborn</span><span>SciPy</span></div>
+        </div>
+        <div class="skill-card">
+          <div class="skill-header"><span class="skill-icon">📊</span><span>BI &amp; Visualization</span></div>
+          <div class="skill-tags"><span>Power BI</span><span>DAX</span><span>Tableau</span><span>Excel VBA</span><span>Power Query</span><span>XLOOKUP</span></div>
+        </div>
+        <div class="skill-card">
+          <div class="skill-header"><span class="skill-icon">☁️</span><span>Cloud &amp; Data Engineering</span></div>
+          <div class="skill-tags"><span>AWS S3</span><span>AWS Glue</span><span>Azure</span><span>Snowflake</span><span>ETL Pipelines</span><span>SSIS</span><span>DBT</span></div>
+        </div>
+        <div class="skill-card">
+          <div class="skill-header"><span class="skill-icon">🗄️</span><span>Databases</span></div>
+          <div class="skill-tags"><span>PostgreSQL</span><span>MySQL</span><span>SQL Server</span><span>MongoDB</span></div>
+        </div>
+        <div class="skill-card">
+          <div class="skill-header"><span class="skill-icon">🏥</span><span>Healthcare Analytics</span></div>
+          <div class="skill-tags"><span>Claims Analytics</span><span>EHR/EMR</span><span>HEDIS</span><span>Star Ratings</span><span>Risk Adjustment</span><span>SDOH</span></div>
+        </div>
+        <div class="skill-card">
+          <div class="skill-header"><span class="skill-icon">💹</span><span>Finance Analytics</span></div>
+          <div class="skill-tags"><span>Financial Reporting</span><span>KPI Analysis</span><span>Variance Analysis</span><span>Revenue Analysis</span></div>
+        </div>
+        <div class="skill-card">
+          <div class="skill-header"><span class="skill-icon">🔬</span><span>Analytics Methods</span></div>
+          <div class="skill-tags"><span>EDA</span><span>Data Profiling</span><span>Root Cause Analysis</span><span>Hypothesis Testing</span><span>A/B Testing</span></div>
+        </div>
+        <div class="skill-card">
+          <div class="skill-header"><span class="skill-icon">📋</span><span>Business Analysis</span></div>
+          <div class="skill-tags"><span>BRD / FRD</span><span>User Stories</span><span>UAT</span><span>GAP Analysis</span><span>Agile / Scrum</span><span>JIRA</span></div>
+        </div>
+        <div class="skill-card">
+          <div class="skill-header"><span class="skill-icon">🛠️</span><span>Tools &amp; Platforms</span></div>
+          <div class="skill-tags"><span>JIRA</span><span>Confluence</span><span>MS Visio</span><span>Git</span><span>Jupyter</span><span>PyCharm</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section id="experience" class="section section-alt">
+    <div class="container">
+      <p class="eyebrow center">Career</p>
+      <h2 class="center">Work Experience</h2>
+      <div class="timeline">
+        <div class="timeline-line"></div>
+
+        <div class="exp-card">
+          <div class="timeline-dot"></div>
+          <div class="exp-inner">
+            <div class="exp-header">
+              <div>
+                <div class="exp-company-row">
+                  <h3>CVS Health</h3>
+                  <span class="badge-current">Current</span>
+                </div>
+                <p class="exp-role">Business Data Analyst</p>
+              </div>
+              <div class="exp-meta">
+                <span>Jul 2025 – Present</span>
+                <span class="exp-loc">USA</span>
+              </div>
+            </div>
+            <ul class="exp-list">
+              <li>Led requirements discovery sessions translating 40+ business requirements into KPIs, BRDs, FRDs, and User Stories, accelerating analytics delivery by 30%.</li>
+              <li>Analyzed 12M+ claims, eligibility, provider, member, and clinical records using SQL, Python, and Snowflake, improving data reliability by 20% and supporting outreach for 50K+ members.</li>
+              <li>Redesigned healthcare data ingestion with automated ETL workflows via AWS Glue &amp; S3, reducing manual effort by 60% and shortening reporting cycles by 2 days.</li>
+              <li>Built executive Power BI dashboards tracking 25+ healthcare metrics across 7 population health programs.</li>
+              <li>Evaluated HEDIS, Star Ratings, Risk Adjustment, and SDOH measures, contributing to a 12% increase in care gap closure rates.</li>
+              <li>Managed UAT activities with 75+ test scenarios through JIRA, resulting in zero critical post-production issues.</li>
+            </ul>
+            <div class="exp-tags">
+              <span>SQL</span><span>Python</span><span>Snowflake</span><span>AWS Glue</span><span>Power BI</span><span>HEDIS</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="exp-card">
+          <div class="timeline-dot"></div>
+          <div class="exp-inner">
+            <div class="exp-header">
+              <div>
+                <h3>Accenture</h3>
+                <p class="exp-role">Business Data Analyst</p>
+              </div>
+              <div class="exp-meta">
+                <span>Aug 2019 – Aug 2023</span>
+                <span class="exp-loc">India</span>
+              </div>
+            </div>
+            <ul class="exp-list">
+              <li>Led requirements gathering workshops translating 30+ business requirements into BRDs, FRDs, and process flows, improving requirement traceability by 25%.</li>
+              <li>Automated reporting workflows using Excel VBA, Macros, and Power BI, reducing manual effort by 35% and saving 10 hours weekly.</li>
+              <li>Examined and standardized 100K+ financial records using SQL and Excel, enabling accurate KPI reporting for finance leadership.</li>
+              <li>Executed EDA and root cause investigations using Python, Pandas, and NumPy, resolving 150+ data discrepancies.</li>
+              <li>Led UAT and Azure data integration initiatives with 80+ test scenarios, reducing reconciliation issues by 25%.</li>
+            </ul>
+            <div class="exp-tags">
+              <span>SQL</span><span>Python</span><span>Power BI</span><span>Excel VBA</span><span>Azure</span><span>UAT</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="section">
+    <div class="container">
+      <p class="eyebrow center">Portfolio</p>
+      <h2 class="center">Featured Projects</h2>
+      <div class="projects-grid">
+        <div class="proj-card">
+          <div class="proj-top">
+            <span class="proj-icon">👥</span>
+            <span class="proj-cat">Business Intelligence</span>
+          </div>
+          <h3>HR Analytics Dashboard</h3>
+          <p>Built a Power BI dashboard using Power Query transformations and conditional DAX logic to classify employees by performance, promotion eligibility, retirement status, and distance — enabling HR teams to instantly surface the 4.9% due for promotion and 8% at layoff risk.</p>
+          <div class="proj-metrics">
+            <div class="metric"><div class="metric-val">4.9%</div><div class="metric-lbl">Promotions Identified</div></div>
+            <div class="metric"><div class="metric-val">8%</div><div class="metric-lbl">At-Risk Flagged</div></div>
+          </div>
+          <div class="proj-tags"><span>Power BI</span><span>DAX</span><span>Power Query</span></div>
+        </div>
+
+        <div class="proj-card">
+          <div class="proj-top">
+            <span class="proj-icon">🏦</span>
+            <span class="proj-cat">Machine Learning</span>
+          </div>
+          <h3>Bank Customer Churn Prediction</h3>
+          <p>Identified at-risk bank customers from 5,998 records using Random Forest with GridSearchCV tuning, applying EDA, IQR outlier treatment, and Spearman feature selection to enable proactive retention decisions.</p>
+          <div class="proj-metrics">
+            <div class="metric"><div class="metric-val">95.33%</div><div class="metric-lbl">Accuracy</div></div>
+            <div class="metric"><div class="metric-val">97.88%</div><div class="metric-lbl">Recall</div></div>
+          </div>
+          <div class="proj-tags"><span>Python</span><span>Random Forest</span><span>Scikit-learn</span><span>EDA</span></div>
+        </div>
+
+        <div class="proj-card">
+          <div class="proj-top">
+            <span class="proj-icon">✈️</span>
+            <span class="proj-cat">Big Data &amp; ML</span>
+          </div>
+          <h3>Flight Delay Prediction</h3>
+          <p>Predicted US flight delays across 180,000 records by building an AWS EMR + Apache Hive pipeline to process large-scale airline data, then applied Logistic Regression in Python.</p>
+          <div class="proj-metrics">
+            <div class="metric"><div class="metric-val">91%</div><div class="metric-lbl">Accuracy</div></div>
+            <div class="metric"><div class="metric-val">92%</div><div class="metric-lbl">Precision</div></div>
+          </div>
+          <div class="proj-tags"><span>AWS EMR</span><span>Apache Hive</span><span>Python</span><span>Logistic Regression</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EDUCATION -->
+  <section id="education" class="section section-alt">
+    <div class="container">
+      <p class="eyebrow center">Academic Background</p>
+      <h2 class="center">Education</h2>
+      <div class="edu-list">
+        <div class="edu-card">
+          <div class="edu-icon">🎓</div>
+          <div class="edu-body">
+            <h3>Master of Sciences in Information Systems</h3>
+            <p class="edu-school">Pace University</p>
+            <p class="edu-loc">New York, USA</p>
+          </div>
+          <span class="edu-period">Sept 2023 – May 2025</span>
+        </div>
+        <div class="edu-card">
+          <div class="edu-icon">🎓</div>
+          <div class="edu-body">
+            <h3>Bachelor of Technology in Computer Science</h3>
+            <p class="edu-school">Punjab Technical University</p>
+            <p class="edu-loc">India</p>
+          </div>
+          <span class="edu-period">Aug 2015 – Jun 2019</span>
+        </div>
+      </div>
+      <div class="expertise-chips">
+        <p class="chips-label">Core Areas of Expertise</p>
+        <div class="chips">
+          <span>Healthcare Analytics</span><span>Financial Services</span><span>Data Warehousing</span>
+          <span>Business Intelligence</span><span>Machine Learning</span><span>ETL &amp; Data Engineering</span>
+          <span>Stakeholder Management</span><span>Agile / Scrum</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section">
+    <div class="container">
+      <p class="eyebrow center">Let's Connect</p>
+      <h2 class="center">Get In Touch</h2>
+      <p class="contact-sub">Open to data analyst roles, consulting opportunities, and collaborations.</p>
+      <div class="contact-grid">
+        <a href="mailto:shivanik4377@gmail.com" class="contact-card">
+          <div class="contact-icon">✉️</div>
+          <div><p class="contact-lbl">Email</p><p class="contact-val">shivanik4377@gmail.com</p></div>
+        </a>
+        <a href="tel:+19176024395" class="contact-card">
+          <div class="contact-icon">📞</div>
+          <div><p class="contact-lbl">Phone</p><p class="contact-val">+1 (917) 602-4395</p></div>
+        </a>
+        <div class="contact-card no-link">
+          <div class="contact-icon">📍</div>
+          <div><p class="contact-lbl">Location</p><p class="contact-val">Jersey City, NJ, USA</p></div>
+        </div>
+        <a href="https://www.linkedin.com/in/kumari--shivani/" target="_blank" class="contact-card">
+          <div class="contact-icon">
+            <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+          </div>
+          <div><p class="contact-lbl">LinkedIn</p><p class="contact-val">Connect on LinkedIn</p></div>
+        </a>
+        <a href="https://github.com/Kumari-Shivani-1113" target="_blank" class="contact-card">
+          <div class="contact-icon">
+            <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
+          </div>
+          <div><p class="contact-lbl">GitHub</p><p class="contact-val">Kumari-Shivani-1113</p></div>
+        </a>
+      </div>
+      <div class="contact-cta">
+        <a href="mailto:shivanik4377@gmail.com" class="btn-primary btn-lg">✉️ Send Me an Email</a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 Kumari Shivani · <a href="https://github.com/Kumari-Shivani-1113" target="_blank">GitHub</a></p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
